@@ -10,6 +10,8 @@
 <img src="https://img.shields.io/github/followers/mufi-ai-official?label=Followers&style=for-the-badge&color=0a0a18" alt="Followers" />
 <a href="https://www.youtube.com/@MufiAIOfficial"><img src="https://img.shields.io/badge/YouTube-Mufi%20AI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 
+**Keywords:** Android Developer Pakistan · Urdu AI Voice Assistant · Kotlin Developer · Jetpack Compose · Gemini AI App · Mufi AI
+
 </div>
 
 ---
@@ -76,7 +78,11 @@ An Android app that understands **Urdu, English and Roman Urdu** voice commands 
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mufi-ai-official&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=mufi-ai-official&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="Trophies" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mufi-ai-official&theme=tokyonight" alt="Profile details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mufi-ai-official&theme=tokyonight" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mufi-ai-official&theme=tokyonight" alt="Most commit language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mufi-ai-official&theme=tokyonight" alt="Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mufi-ai-official&theme=tokyonight&utcOffset=5" alt="Productive time" />
 
 <img src="https://ghchart.rshah.org/2dd4bf/mufi-ai-official" alt="Contribution graph" />
 
