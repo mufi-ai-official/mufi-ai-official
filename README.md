@@ -4,11 +4,15 @@
 
 ### 🤖 Creator of Mufi AI — Urdu AI Voice Assistant
 
+<div align="center"><img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/assets/mufi-3d-animation.gif" alt="Mufi AI 3D animation" width="640" /></div>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=Android+Developer;Creator+of+Mufi+AI;Urdu+AI+Voice+Assistant;Kotlin+%E2%80%A2+Jetpack+Compose;Building+AI+for+Pakistan+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing animation" />
 
 <img src="https://komarev.com/ghpvc/?username=mufi-ai-official&label=Profile%20Views&color=2dd4bf&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/mufi-ai-official?label=Followers&style=for-the-badge&color=0a0a18" alt="Followers" />
 <a href="https://www.youtube.com/@MufiAIOfficial"><img src="https://img.shields.io/badge/YouTube-Mufi%20AI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<img src="https://img.shields.io/github/v/release/mufi-ai-official/MUFI-AI?style=for-the-badge&color=2DD4BF&label=Latest%20Release" alt="Latest release" />
+<img src="https://img.shields.io/github/downloads/mufi-ai-official/MUFI-AI/total?style=for-the-badge&color=0a0a18&label=Downloads" alt="Downloads" />
 
 **Keywords:** Android Developer Pakistan · Urdu AI Voice Assistant · Kotlin Developer · Jetpack Compose · Gemini AI App · Mufi AI
 
