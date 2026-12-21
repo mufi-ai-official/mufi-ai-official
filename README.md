@@ -109,10 +109,6 @@ An Android app that understands **Urdu, English and Roman Urdu** voice commands 
 - 🎙️ Voice features — TTS, speech recognition, wake word
 - 🛠️ App UI, media players & phone automation
 
-## 📈 Activity Graph
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mufi-ai-official&theme=tokyo-night&hide_border=true&bg_color=0d1117" alt="Activity graph" />
-</div>
 
 ## 💬 Dev Quote
 <div align="center">
