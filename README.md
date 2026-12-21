@@ -4,6 +4,8 @@
 
 ### 🤖 Creator of Mufi AI — Urdu AI Voice Assistant
 
+Muzammil — Android Developer from Lahore, Pakistan, creator of Mufi AI (MUFI AI Official), Urdu AI voice assistant.
+
 <div align="center"><img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/assets/mufi-3d-animation.gif" alt="Mufi AI 3D animation" width="640" /></div>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=Android+Developer;Creator+of+Mufi+AI;Urdu+AI+Voice+Assistant;Kotlin+%E2%80%A2+Jetpack+Compose;Building+AI+for+Pakistan+%F0%9F%87%B5%F0%9F%87%B0" alt="Typing animation" />
