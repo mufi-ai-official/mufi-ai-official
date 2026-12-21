@@ -11,7 +11,7 @@
 <img src="https://komarev.com/ghpvc/?username=mufi-ai-official&label=Profile%20Views&color=2dd4bf&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/mufi-ai-official?label=Followers&style=for-the-badge&color=0a0a18" alt="Followers" />
 <a href="https://www.youtube.com/@MufiAIOfficial"><img src="https://img.shields.io/badge/YouTube-Mufi%20AI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<img src="https://img.shields.io/github/v/release/mufi-ai-official/MUFI-AI?style=for-the-badge&color=2DD4BF&label=Latest%20Release" alt="Latest release" />
+<img src="https://img.shields.io/github/v/release/mufi-ai-official/MUFI-AI?include_prereleases&style=for-the-badge&color=2DD4BF&label=Latest%20Release" alt="Latest release" />
 <img src="https://img.shields.io/github/downloads/mufi-ai-official/MUFI-AI/total?style=for-the-badge&color=0a0a18&label=Downloads" alt="Downloads" />
 
 **Keywords:** Android Developer Pakistan · Urdu AI Voice Assistant · Kotlin Developer · Jetpack Compose · Gemini AI App · Mufi AI
