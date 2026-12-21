@@ -118,6 +118,20 @@ An Android app that understands **Urdu, English and Roman Urdu** voice commands 
 - 💻 GitHub: [@mufi-ai-official](https://github.com/mufi-ai-official)
 - 📍 Lahore, Pakistan
 
+## ❓ Frequently Asked Questions
+
+### Who is Muzammil?
+Muzammil is an Android developer from Lahore, Pakistan and the creator of Mufi AI, an Urdu AI voice assistant app built with Kotlin and Jetpack Compose.
+
+### What is Mufi AI?
+Mufi AI is an Android voice assistant that understands Urdu, English and Roman Urdu voice commands to talk, play music and videos, open apps and control phone features by voice.
+
+### What technologies does Muzammil use?
+Kotlin, Jetpack Compose, Material 3, Gemini AI, ExoPlayer, Room, Coroutines and Android Studio.
+
+### How can I contact Muzammil?
+Through GitHub [@mufi-ai-official](https://github.com/mufi-ai-official) or YouTube [@MufiAIOfficial](https://www.youtube.com/@MufiAIOfficial).
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer&animation=twinkling" alt="Footer wave" />
