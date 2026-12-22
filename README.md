@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=180&section=header&text=Muzammil&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Android%20Developer%20%C2%B7%20Creator%20of%20Mufi%20AI&descAlignY=58&descSize=18" alt="Header banner" />
+<img src="https://raw.githubusercontent.com/mufi-ai-official/MUFI-AI/main/assets/muzammil-coding-animated.gif" alt="Muzammil coding" width="320" />
 
 ### 🤖 Creator of Mufi AI — Urdu AI Voice Assistant
 
